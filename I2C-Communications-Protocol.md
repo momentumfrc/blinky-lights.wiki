@@ -28,7 +28,7 @@ The payload consists of a series of bytes that specify a paint/display command a
 | 0x02 | Pixel address ; RGB value | Set single pixel color at pixel address. |
 | 0x03 | Start address ; RGB value ; Length | Set "Length" pixels starting at "Start address". |
 | 0x04 | Start address ; RGB value ; Length ; Stride | Set "Length" pixels starting at "Start address", repeat pattern every "Stride" pixels until the end of the strip.<br>Stride of 0 will write the pattern once and stop without repeating. |
-| 0x05 | Start address ; RGB value ; Length ; Stride ; Max length | Set "Length" pixels starting at "Start address", repeat pattern every "Stride" pixels until Max length after Start or the end of the strip.<br>Stride of 0 will write the pattern once and stop without repeating. |
+| 0x05 | Start address ; RGB value ; Length ; Stride ; Max length | Set "Length" pixels starting at "Start address", repeat pattern every "Stride" pixels until Max length after Start or the end of the strip.<br>Stride of 0 will write the pattern once and stop without repeating.<br>Max Length of 0 will fill to the end of the strip. |
 
 ### Example Packets
 Here are some example packets.  These can be written from the RoboRIO using writeBulk().
